@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGF GeNxt RISE — Marketing Plan of Action</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red: #E8192C;
+    --red-dark: #b0101f;
+    --red-glow: rgba(232,25,44,0.15);
+    --blue: #2255A4;
+    --blue-light: #4d8de8;
+    --navy: #0d1b3e;
+    --navy-mid: #1a2a52;
+    --dark: #0a0f1e;
+    --surface: #111827;
+    --surface2: #1c2537;
+    --surface3: #243049;
+    --border: rgba(255,255,255,0.07);
+    --border2: rgba(255,255,255,0.12);
+    --text: #f0f4ff;
+    --text-dim: rgba(240,244,255,0.6);
+    --text-faint: rgba(240,244,255,0.35);
+    --gold: #f59e0b;
+    --green: #10b981;
+    --purple: #8b5cf6;
+    --pink: #ec4899;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+
+  /* BACKGROUND TEXTURE */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 600px 400px at 80% 10%, rgba(232,25,44,0.06) 0%, transparent 70%),
+      radial-gradient(ellipse 500px 400px at 5% 60%, rgba(34,85,164,0.07) 0%, transparent 70%),
+      radial-gradient(ellipse 400px 300px at 50% 100%, rgba(232,25,44,0.04) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    position: relative;
+    z-index: 10;
+    padding: 48px 0 0;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .header-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(232,25,44,0.12);
+    border: 1px solid rgba(232,25,44,0.3);
+    padding: 5px 16px;
+    border-radius: 100px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #ff6b7a;
+    margin-bottom: 20px;
+  }
+
+  .pulse-dot {
+    width: 6px; height: 6px;
+    background: var(--red);
+    border-radius: 50%;
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%,100% { opacity:1; transform:scale(1); box-shadow: 0 0 0 0 rgba(232,25,44,0.5); }
+    50% { opacity:0.7; transform:scale(1.3); box-shadow: 0 0 0 4px rgba(232,25,44,0); }
+  }
+
+  .site-header h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.05;
+    margin-bottom: 10px;
+  }
+
+  .site-header h1 .accent { color: var(--red); }
+  .site-header h1 .dim { color: var(--blue-light); }
+
+  .site-header .subtitle {
+    font-size: 16px;
+    color: var(--text-dim);
+    max-width: 560px;
+    margin: 0 auto 16px;
+    font-weight: 400;
+  }
+
+  .header-meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+  }
+
+  .meta-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--surface);
+    border: 1px solid var(--border2);
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-dim);
+  }
+
+  .meta-chip .dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+  .dot-red { background: var(--red); }
+  .dot-gold { background: var(--gold); }
+  .dot-green { background: var(--green); }
+
+  .header-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent);
+  }
+
+  /* ── LAYOUT ── */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .section {
+    padding: 56px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section:last-child { border-bottom: none; }
+
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 12px;
+  }
+
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: var(--red);
+    border-radius: 2px;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(22px, 3vw, 30px);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .section-desc {
+    color: var(--text-dim);
+    font-size: 14.5px;
+    max-width: 680px;
+    margin-bottom: 36px;
+  }
+
+  /* ── SITUATION ANALYSIS ── */
+  .situation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .situation-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+
+  .situation-card:hover { border-color: var(--border2); }
+
+  .situation-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    border-radius: 14px 14px 0 0;
+  }
+
+  .card-warn::before { background: linear-gradient(90deg, var(--gold), #f97316); }
+  .card-danger::before { background: linear-gradient(90deg, var(--red), #f97316); }
+  .card-ok::before { background: linear-gradient(90deg, var(--green), #059669); }
+
+  .situation-icon { font-size: 26px; margin-bottom: 10px; display: block; }
+
+  .situation-card h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .situation-card p {
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.5;
+  }
+
+  /* ── STRATEGY PILLARS ── */
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+
+  .pillar-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 26px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .pillar-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+  }
+
+  .pillar-number {
+    position: absolute;
+    top: 20px; right: 20px;
+    font-family: 'Syne', sans-serif;
+    font-size: 48px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.04);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .pillar-icon {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    margin-bottom: 14px;
+  }
+
+  .pi-red { background: rgba(232,25,44,0.15); }
+  .pi-blue { background: rgba(34,85,164,0.2); }
+  .pi-gold { background: rgba(245,158,11,0.15); }
+  .pi-green { background: rgba(16,185,129,0.15); }
+  .pi-purple { background: rgba(139,92,246,0.15); }
+  .pi-pink { background: rgba(236,72,153,0.15); }
+
+  .pillar-card h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .pillar-card p {
+    font-size: 13.5px;
+    color: var(--text-dim);
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+
+  .pillar-actions {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .pillar-actions li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.5;
+  }
+
+  .pillar-actions li::before {
+    content: '→';
+    color: var(--red);
+    font-size: 12px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    font-weight: 700;
+  }
+
+  /* ── REEL SCRIPTS ── */
+  .reel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+
+  .reel-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .reel-header {
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .reel-num {
+    width: 32px; height: 32px;
+    background: var(--red);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .reel-header h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .reel-header .reel-tag {
+    margin-left: auto;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    background: var(--surface2);
+    padding: 3px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+
+  .reel-body { padding: 20px; }
+
+  .reel-hook {
+    background: rgba(232,25,44,0.08);
+    border-left: 3px solid var(--red);
+    padding: 10px 14px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 14px;
+  }
+
+  .reel-hook-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 4px;
+  }
+
+  .reel-hook p {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.5;
+    font-style: italic;
+  }
+
+  .reel-beats {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .reel-beats li {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.5;
+  }
+
+  .beat-time {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--blue-light);
+    letter-spacing: 1px;
+    background: rgba(77,141,232,0.1);
+    padding: 2px 7px;
+    border-radius: 5px;
+    height: fit-content;
+    margin-top: 2px;
+    flex-shrink: 0;
+    font-family: monospace;
+    min-width: 44px;
+    text-align: center;
+  }
+
+  .reel-cta {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background: var(--surface2);
+    border-radius: 8px;
+    font-size: 12px;
+    color: var(--text-dim);
+  }
+
+  .reel-cta strong { color: var(--gold); }
+
+  /* ── TIMELINE ── */
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    position: relative;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 90px;
+    top: 0; bottom: 0;
+    width: 1px;
+    background: linear-gradient(180deg, var(--red) 0%, var(--blue) 50%, var(--red) 100%);
+    opacity: 0.3;
+  }
+
+  .timeline-week {
+    display: flex;
+    gap: 0;
+    position: relative;
+  }
+
+  .timeline-label {
+    width: 90px;
+    flex-shrink: 0;
+    padding: 24px 16px 24px 0;
+    text-align: right;
+  }
+
+  .week-badge {
+    display: inline-block;
+    font-family: 'Syne', sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: white;
+    background: var(--red);
+    padding: 4px 8px;
+    border-radius: 6px;
+  }
+
+  .week-dates {
+    display: block;
+    font-size: 10px;
+    color: var(--text-faint);
+    margin-top: 4px;
+    line-height: 1.4;
+  }
+
+  .timeline-node {
+    width: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 28px;
+    flex-shrink: 0;
+    position: relative;
+  }
+
+  .node-dot {
+    width: 14px; height: 14px;
+    background: var(--red);
+    border-radius: 50%;
+    border: 2px solid var(--dark);
+    flex-shrink: 0;
+    box-shadow: 0 0 0 3px rgba(232,25,44,0.2);
+    z-index: 1;
+  }
+
+  .timeline-content {
+    flex: 1;
+    padding: 18px 0 18px 24px;
+  }
+
+  .timeline-week-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: var(--text);
+  }
+
+  .timeline-week-theme {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--red);
+    margin-bottom: 12px;
+  }
+
+  .timeline-tasks {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .tl-task {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.5;
+  }
+
+  .tl-task-icon { flex-shrink: 0; font-size: 14px; }
+
+  /* ── TEAM ROSTER ── */
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+  }
+
+  .member-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .member-card:hover {
+    border-color: var(--border2);
+    transform: translateY(-1px);
+  }
+
+  .member-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .member-avatar {
+    width: 42px; height: 42px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .member-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .member-role {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-faint);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 2px;
+  }
+
+  .role-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .member-tasks {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .member-tasks li {
+    font-size: 12.5px;
+    color: var(--text-dim);
+    line-height: 1.5;
+    display: flex;
+    gap: 7px;
+    align-items: flex-start;
+  }
+
+  .member-tasks li::before {
+    content: '▸';
+    color: var(--text-faint);
+    font-size: 10px;
+    margin-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .member-kpi {
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 11.5px;
+    font-weight: 500;
+    border: 1px solid var(--border);
+    color: var(--text-faint);
+  }
+
+  .member-kpi strong { color: var(--text); }
+
+  /* ── DO / DON'T ── */
+  .dodont-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  @media (max-width: 600px) {
+    .dodont-grid { grid-template-columns: 1fr; }
+    .timeline::before { left: 70px; }
+    .timeline-label { width: 70px; }
+  }
+
+  .dodont-col {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .dodont-header {
+    padding: 14px 20px;
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .do-header { background: rgba(16,185,129,0.1); color: #34d399; }
+  .dont-header { background: rgba(232,25,44,0.1); color: #f87171; }
+
+  .dodont-items {
+    list-style: none;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .dodont-items li {
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.5;
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .check { color: #34d399; flex-shrink: 0; margin-top: 2px; }
+  .cross { color: #f87171; flex-shrink: 0; margin-top: 2px; }
+
+  /* ── METRICS ── */
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+  }
+
+  .metric-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .metric-value {
+    font-family: 'Syne', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .metric-label {
+    font-size: 12px;
+    color: var(--text-faint);
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  /* ── HIGHLIGHT BOX ── */
+  .highlight-box {
+    background: linear-gradient(135deg, rgba(232,25,44,0.1) 0%, rgba(34,85,164,0.1) 100%);
+    border: 1px solid rgba(232,25,44,0.25);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 32px;
+  }
+
+  .highlight-box h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #ff8a94;
+  }
+
+  .highlight-box p {
+    font-size: 13.5px;
+    color: var(--text-dim);
+    line-height: 1.65;
+  }
+
+  /* ── COLOR ROLE LEGEND ── */
+  .legend-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: var(--text-dim);
+    font-weight: 500;
+  }
+
+  .legend-swatch {
+    width: 12px; height: 12px;
+    border-radius: 3px;
+  }
+
+  /* ── FOOTER ── */
+  .site-footer {
+    padding: 40px 24px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    color: var(--text-faint);
+    font-size: 12px;
+  }
+
+  .site-footer strong { color: var(--red); }
+
+  /* Print */
+  @media print {
+    body { background: white; color: black; }
+    body::before { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════ HEADER ═══════════════════════ -->
+<header class="site-header">
+  <div class="container">
+    <div class="header-eyebrow">
+      <div class="pulse-dot"></div>
+      AGF GeNxt RISE · Summer Camp 2026
+    </div>
+    <h1>
+      Marketing<br>
+      <span class="dim">Plan of</span> <span class="accent">Action</span>
+    </h1>
+    <p class="subtitle">
+      A full-stack campaign strategy — fresh channels, reel scripts, role assignments and a day-by-day execution calendar for your team of 11.
+    </p>
+    <div class="header-meta">
+      <div class="meta-chip"><div class="dot dot-red"></div> Camp: 8–12 June 2026</div>
+      <div class="meta-chip"><div class="dot dot-gold"></div> Early Bird: 20 May 2026</div>
+      <div class="meta-chip"><div class="dot dot-green"></div> 31 Days to Market</div>
+      <div class="meta-chip">11 Team Members</div>
+    </div>
+    <div class="header-divider"></div>
+  </div>
+</header>
+
+<!-- ═══════════════════════ 01 · SITUATION ═══════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">01 · Situation Audit</div>
+    <h2 class="section-title">Where You Stand Right Now</h2>
+    <p class="section-desc">Honest look at what's been exhausted and what's still available — no point pushing dead channels harder.</p>
+
+    <div class="situation-grid">
+      <div class="situation-card card-danger">
+        <span class="situation-icon">😮‍💨</span>
+        <h3>Community Fatigue</h3>
+        <p>Your WhatsApp groups and communities have seen too much. Posting again risks being ignored or muted — avoid.</p>
+      </div>
+      <div class="situation-card card-warn">
+        <span class="situation-icon">🤝</span>
+        <h3>Intern & Educator Chain Used</h3>
+        <p>The sharing-chain tactic is spent. Re-using it creates noise without new reach — needs to be done sparingly with new hooks.</p>
+      </div>
+      <div class="situation-card card-warn">
+        <span class="situation-icon">🏫</span>
+        <h3>Principal Outreach = Rare</h3>
+        <p>Reserve for strategic, high-conversion schools only. Don't spray. Pick 3–5 schools with large Grade 5–8 cohorts.</p>
+      </div>
+      <div class="situation-card card-ok">
+        <span class="situation-icon">📱</span>
+        <h3>Meta Ads Still Work</h3>
+        <p>Paid reach is untapped outside your circle. A well-targeted ad to parents of Gr 5–8 in your city is fresh territory.</p>
+      </div>
+      <div class="situation-card card-ok">
+        <span class="situation-icon">🎬</span>
+        <h3>Reels Can Break Through</h3>
+        <p>You haven't cracked the right reel format yet. A scroll-stopper reel with the right hook can still go viral organically.</p>
+      </div>
+      <div class="situation-card card-ok">
+        <span class="situation-icon">🧲</span>
+        <h3>Cold Audiences Untouched</h3>
+        <p>Parent Facebook groups, Reddit/Quora parenting communities, school notice boards — none of these have been tapped.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ 02 · STRATEGY PILLARS ═══════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">02 · Strategy Pillars</div>
+    <h2 class="section-title">6 Pillars to Drive Registrations</h2>
+    <p class="section-desc">Each pillar targets a distinct channel and audience — no overlap, no channel fatigue.</p>
+
+    <div class="pillars-grid">
+
+      <div class="pillar-card">
+        <div class="pillar-number">01</div>
+        <div class="pillar-icon pi-red">🎯</div>
+        <h3>Cold Parent Outreach</h3>
+        <p>Reach parents who've never heard of ANON — Facebook parent groups, apartment society WhatsApp (through members), Quora Spaces.</p>
+        <ul class="pillar-actions">
+          <li>Join 10–15 local parenting Facebook groups and post a genuine, non-spammy announcement</li>
+          <li>Find apartment society groups via team members' personal contacts and request a pin</li>
+          <li>Post a Quora answer to "best summer camps for kids 2026" pointing to the program</li>
+          <li>Drop into Reddit r/India or regional subs with an authentic post, not an ad</li>
+        </ul>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-number">02</div>
+        <div class="pillar-icon pi-red">🎬</div>
+        <h3>Reel Strategy — 3 Scripts</h3>
+        <p>Three distinct reel formats, each targeting a different emotion: curiosity, FOMO, and aspiration. Produce all three in Week 1.</p>
+        <ul class="pillar-actions">
+          <li>Reel 1 — "The Problem" hook: why most kids have a boring summer</li>
+          <li>Reel 2 — "Student POV" transformation: before/after a creativity camp</li>
+          <li>Reel 3 — "Trophy Reveal" aspirational: who wins the GeNxt RISE trophy?</li>
+          <li>Boost best-performing reel with Meta Ads (₹500–₹1000/day, 5-day burst)</li>
+        </ul>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-number">03</div>
+        <div class="pillar-icon pi-gold">📣</div>
+        <h3>Referral Engine (Fresh Design)</h3>
+        <p>Not the old chain — this is a structured peer-referral: every student who registers gets a unique code. Their friend registers = both get a benefit (certificate upgrade, priority batch pick).</p>
+        <ul class="pillar-actions">
+          <li>Create a simple referral form (Google Form) with a unique name-based code</li>
+          <li>Announce it on registration confirmation: "Refer a friend, unlock priority batch"</li>
+          <li>Share referral mechanics as a reel/story — gamify it publicly</li>
+          <li>Track referrals manually via Ridhima / Ashmit weekly</li>
+        </ul>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-number">04</div>
+        <div class="pillar-icon pi-blue">🏫</div>
+        <h3>Hyper-Targeted School Play</h3>
+        <p>Instead of emailing all schools, pick 5 high-potential schools with a personal touch. Send a physical or digital info packet — not a generic flyer.</p>
+        <ul class="pillar-actions">
+          <li>Identify 5 schools where team members have a real connection</li>
+          <li>Send a personalised WhatsApp message to school coordinators (not principals)</li>
+          <li>Offer to do a free 20-min "Creativity Talk" demo class for Grade 6–7 students online</li>
+          <li>Demo class creates attendees who are warm leads for the paid camp</li>
+        </ul>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-number">05</div>
+        <div class="pillar-icon pi-green">💰</div>
+        <h3>Early Bird Urgency Sprint</h3>
+        <p>The May 20 deadline is powerful — but only if used as a proper countdown, not just a line in a flyer. Create daily urgency content.</p>
+        <ul class="pillar-actions">
+          <li>Daily Stories countdown from May 8 → May 20 (12 days)</li>
+          <li>"X seats left" posts — update every 2 days (even if estimated)</li>
+          <li>Testimonial or preview content drops every 3 days to keep warm audience engaged</li>
+          <li>Final 48-hour push: a reel + story + DM blast to all who engaged but didn't register</li>
+        </ul>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-number">06</div>
+        <div class="pillar-icon pi-purple">🤝</div>
+        <h3>Micro-Influencer & Collab</h3>
+        <p>Approach 3–5 local parent bloggers, education micro-influencers (5k–50k followers) or student YouTubers. Offer a free seat in exchange for a story/post.</p>
+        <ul class="pillar-actions">
+          <li>Search Instagram for "parenting India", "homeschooling India", "EdTech India" micro-accounts</li>
+          <li>Offer: 1 free seat + E-certificate to influencer's child / audience member for a story feature</li>
+          <li>Collaborate with 1–2 education blogs to publish a guest post about creativity in kids</li>
+          <li>Reach out to local school newsletters / PTAs that accept submissions</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ 03 · REEL SCRIPTS ═══════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">03 · Reel Scripts</div>
+    <h2 class="section-title">3 Scroll-Stopping Reel Ideas</h2>
+    <p class="section-desc">Each script has a hook in the first 2 seconds — that's what decides if someone watches or scrolls. Shoot all three, post the best one first.</p>
+
+    <div class="reel-grid">
+
+      <!-- REEL 1 -->
+      <div class="reel-card">
+        <div class="reel-header">
+          <div class="reel-num">1</div>
+          <h3>"The Boring Summer" — Problem Hook</h3>
+          <span class="reel-tag">Curiosity</span>
+        </div>
+        <div class="reel-body">
+          <div class="reel-hook">
+            <div class="reel-hook-label">🎣 Hook (0–2s)</div>
+            <p>"Your child has 2 months off. What's the plan — more screen time?"</p>
+          </div>
+          <ul class="reel-beats">
+            <li><span class="beat-time">0–2s</span>Text on screen over dark background: "Summer 2026. 60 days. What's your kid actually doing?" — fast cut to a bored kid on phone.</li>
+            <li><span class="beat-time">3–8s</span>Voiceover + cuts: "Most kids spend it watching. Some kids spend it growing." — cut to kids laughing, presenting, pitching.</li>
+            <li><span class="beat-time">9–20s</span>Quick-fire showcase: "Creative Storytelling. Entrepreneur Mindset. Idea Pitch. Creative Fitness." — text pop with upbeat music.</li>
+            <li><span class="beat-time">21–27s</span>Screen: "AGF GeNxt RISE — 5 days that change how your child thinks. Grade 5–8." — ANON logo end card.</li>
+          </ul>
+          <div class="reel-cta"><strong>CTA text overlay:</strong> "Register before 20th May — Early Bird ₹399. Link in bio."</div>
+        </div>
+      </div>
+
+      <!-- REEL 2 -->
+      <div class="reel-card">
+        <div class="reel-header">
+          <div class="reel-num">2</div>
+          <h3>"What if…" — Aspiration Hook</h3>
+          <span class="reel-tag">Aspiration</span>
+        </div>
+        <div class="reel-body">
+          <div class="reel-hook">
+            <div class="reel-hook-label">🎣 Hook (0–2s)</div>
+            <p>"What if your child could pitch an idea like a CEO — by next month?"</p>
+          </div>
+          <ul class="reel-beats">
+            <li><span class="beat-time">0–2s</span>Bold text on screen: "What if your child could pitch an idea like a CEO?" Voiceover delivers line confidently.</li>
+            <li><span class="beat-time">3–10s</span>Montage of camp topic names appearing one by one with satisfying animation: Storytelling → Creativity Talk → Entrepreneur Debate → Idea Pitch → Trophy.</li>
+            <li><span class="beat-time">11–20s</span>A team member (on camera, smiling) speaks: "In 5 days at AGF GeNxt RISE, students from Grade 5–8 learn to think creatively, speak confidently, and lead with ideas."</li>
+            <li><span class="beat-time">21–27s</span>"Top 3 students win the GeNxt RISE Creativity Trophy. All get E-certificates." End card with link.</li>
+          </ul>
+          <div class="reel-cta"><strong>Caption hook:</strong> "Is your child the next creative leader? 🏆 Only ₹399. 8–12 June 2026. Online."</div>
+        </div>
+      </div>
+
+      <!-- REEL 3 -->
+      <div class="reel-card">
+        <div class="reel-header">
+          <div class="reel-num">3</div>
+          <h3>"Behind the Scenes" — FOMO Hook</h3>
+          <span class="reel-tag">FOMO / Social Proof</span>
+        </div>
+        <div class="reel-body">
+          <div class="reel-hook">
+            <div class="reel-hook-label">🎣 Hook (0–2s)</div>
+            <p>"POV: You signed up. Here's what your summer actually looks like 👇"</p>
+          </div>
+          <ul class="reel-beats">
+            <li><span class="beat-time">0–2s</span>Text: "POV: You just signed up for the most different summer camp ever 👇" — builds curiosity immediately.</li>
+            <li><span class="beat-time">3–12s</span>Day-by-day text cards: "Day 1 → You tell a story no one's heard. Day 2 → You debate like an entrepreneur. Day 3 → You pitch your wildest idea. Day 4 → Creative Challenge. Day 5 → You WIN." Each with a quick energetic visual cut.</li>
+            <li><span class="beat-time">13–22s</span>Team member on cam: "Seats are limited. The Early Bird deadline is 20th May. Don't let your kid miss this." Genuine, not salesy.</li>
+            <li><span class="beat-time">23–27s</span>ANON logo + link + "June 8–12, 2026 · Online · Grade 5–8"</li>
+          </ul>
+          <div class="reel-cta"><strong>Pro tip:</strong> Post this reel as a <strong>Collab post</strong> with 1–2 micro-influencers to double organic reach at zero extra cost.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ 04 · TIMELINE ═══════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">04 · Campaign Timeline</div>
+    <h2 class="section-title">31-Day Execution Roadmap</h2>
+    <p class="section-desc">Week-by-week breakdown of what to do, when to do it, and what the goal of each phase is.</p>
+
+    <div class="timeline">
+
+      <div class="timeline-week">
+        <div class="timeline-label">
+          <span class="week-badge">Week 1</span>
+          <span class="week-dates">May 8–14</span>
+        </div>
+        <div class="timeline-node"><div class="node-dot"></div></div>
+        <div class="timeline-content">
+          <div class="timeline-week-title">🔥 Launch & Build Awareness</div>
+          <div class="timeline-week-theme">Theme: Make Noise in Fresh Places</div>
+          <div class="timeline-tasks">
+            <div class="tl-task"><span class="tl-task-icon">🎬</span> Shoot all 3 reels in one session — script, film, edit. Post Reel 1 (The Problem) on Day 1.</div>
+            <div class="tl-task"><span class="tl-task-icon">📣</span> Join 10 parent Facebook groups. Post organic announcement (non-spammy, community-friendly tone).</div>
+            <div class="tl-task"><span class="tl-task-icon">📊</span> Launch Meta Ads on Reel 1. Target: Parents of children 10–14, in Tier 1 cities, interested in education & parenting.</div>
+            <div class="tl-task"><span class="tl-task-icon">📧</span> Send personalised outreach to 5 school coordinators offering a free demo class.</div>
+            <div class="tl-task"><span class="tl-task-icon">📸</span> Daily Instagram/FB Stories: Countdown to Early Bird + topic teasers (one topic per story).</div>
+            <div class="tl-task"><span class="tl-task-icon">🤝</span> Identify and DM 5 micro-influencers offering the collab deal.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-week">
+        <div class="timeline-label">
+          <span class="week-badge" style="background:var(--blue);">Week 2</span>
+          <span class="week-dates">May 15–20</span>
+        </div>
+        <div class="timeline-node"><div class="node-dot" style="background:var(--blue)"></div></div>
+        <div class="timeline-content">
+          <div class="timeline-week-title">⏰ Early Bird Urgency Crunch</div>
+          <div class="timeline-week-theme">Theme: Convert Warm Leads Before May 20</div>
+          <div class="timeline-tasks">
+            <div class="tl-task"><span class="tl-task-icon">🚨</span> Post Reel 2 (What If…) on May 15 — boost it with Meta Ads.</div>
+            <div class="tl-task"><span class="tl-task-icon">📲</span> Daily Stories: "X seats left", "Last 5 days for Early Bird", registration link prominently shown.</div>
+            <div class="tl-task"><span class="tl-task-icon">📩</span> DM everyone who liked/shared Reel 1 with a personal message: "Did you check out the GeNxt RISE camp? Early Bird ends 20th May."</div>
+            <div class="tl-task"><span class="tl-task-icon">🏫</span> Conduct free 20-min demo class online for interested school cohorts — pitch the paid camp at the end.</div>
+            <div class="tl-task"><span class="tl-task-icon">🏆</span> Announce the Referral Program publicly — post, story, reel teaser.</div>
+            <div class="tl-task"><span class="tl-task-icon">📊</span> Review Meta Ads: pause underperformers, increase budget on winning creative.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-week">
+        <div class="timeline-label">
+          <span class="week-badge" style="background:var(--gold); color:#1a1a1a;">Week 3</span>
+          <span class="week-dates">May 21–28</span>
+        </div>
+        <div class="timeline-node"><div class="node-dot" style="background:var(--gold)"></div></div>
+        <div class="timeline-content">
+          <div class="timeline-week-title">💡 Social Proof & Content Depth</div>
+          <div class="timeline-week-theme">Theme: Build Trust With New Audiences</div>
+          <div class="timeline-tasks">
+            <div class="tl-task"><span class="tl-task-icon">🎬</span> Post Reel 3 (POV / FOMO) — try as a Collab post with an influencer who agreed.</div>
+            <div class="tl-task"><span class="tl-task-icon">💬</span> Share a "meet the camp" post — introduce 2–3 facilitators/educators with their creativity credentials.</div>
+            <div class="tl-task"><span class="tl-task-icon">📝</span> Publish a blog/LinkedIn post: "Why every 5th–8th grader needs a creativity bootcamp in 2026" — share in education groups.</div>
+            <div class="tl-task"><span class="tl-task-icon">📲</span> Send a WhatsApp Broadcast (to opted-in contacts only) with a "what to expect at camp" preview.</div>
+            <div class="tl-task"><span class="tl-task-icon">🎁</span> Announce any remaining Early Bird extensions or last-minute offers — limited to 10 more seats.</div>
+            <div class="tl-task"><span class="tl-task-icon">📊</span> Track registrations vs. target. If behind, escalate Meta Ads spend.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-week">
+        <div class="timeline-label">
+          <span class="week-badge" style="background:var(--green);">Week 4</span>
+          <span class="week-dates">May 29–June 7</span>
+        </div>
+        <div class="timeline-node"><div class="node-dot" style="background:var(--green)"></div></div>
+        <div class="timeline-content">
+          <div class="timeline-week-title">🚀 Final Push & Pre-Camp Excitement</div>
+          <div class="timeline-week-theme">Theme: Close Remaining Seats + Hype Registered Students</div>
+          <div class="timeline-tasks">
+            <div class="tl-task"><span class="tl-task-icon">🔔</span> "Camp starts in X days" countdown posts — build excitement with registered students too (they share = more reach).</div>
+            <div class="tl-task"><span class="tl-task-icon">📹</span> Post a "sneak peek" or "prep for camp" reel/video — behind the scenes of preparation.</div>
+            <div class="tl-task"><span class="tl-task-icon">🏆</span> Reveal the GeNxt RISE Trophy on stories/post — "this is what top 3 students will win" — visual reveal = high engagement.</div>
+            <div class="tl-task"><span class="tl-task-icon">📩</span> Final DM sweep: anyone who expressed interest but didn't register gets one personal follow-up.</div>
+            <div class="tl-task"><span class="tl-task-icon">✅</span> Send confirmation kit to registered students: schedule, what to prepare, Zoom/platform link.</div>
+            <div class="tl-task"><span class="tl-task-icon">📊</span> Close ads on June 5. Focus on delivery and operations from June 6 onward.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-week">
+        <div class="timeline-label">
+          <span class="week-badge" style="background:var(--purple);">Camp</span>
+          <span class="week-dates">June 8–12</span>
+        </div>
+        <div class="timeline-node"><div class="node-dot" style="background:var(--purple)"></div></div>
+        <div class="timeline-content">
+          <div class="timeline-week-title">🎉 Camp Week — Live Marketing Asset</div>
+          <div class="timeline-week-theme">Theme: Document Everything → Content for Future Batches</div>
+          <div class="timeline-tasks">
+            <div class="tl-task"><span class="tl-task-icon">📱</span> Post daily Stories/Reels from camp: student moments (with permission), energy, creativity challenges.</div>
+            <div class="tl-task"><span class="tl-task-icon">🏆</span> Trophy handover moment — film it, it's your best future marketing content.</div>
+            <div class="tl-task"><span class="tl-task-icon">💬</span> Collect 3–5 video testimonials from students and parents at end of camp — use for Batch 2 / future events.</div>
+            <div class="tl-task"><span class="tl-task-icon">🎬</span> Record 1–2 session highlights (with permission) to use as social proof reels in future.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ 05 · TEAM ASSIGNMENTS ═══════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">05 · Team Assignments</div>
+    <h2 class="section-title">Who Does What</h2>
+    <p class="section-desc">Every member has a clear lane. No one should be doing everything — and no task should have no owner.</p>
+
+    <div class="legend-row">
+      <div class="legend-item"><div class="legend-swatch" style="background:#E8192C;"></div> Creative & Content</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:#2255A4;"></div> Outreach & Growth</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:#f59e0b;"></div> Strategy & Ops</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:#10b981;"></div> School & Community</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:#8b5cf6;"></div> Tech & Tracking</div>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- Yashika -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#E8192C,#c0001e);">YB</div>
+          <div>
+            <div class="member-name">Yashika Bindal - 8:30 PM</div>
+            <div class="member-role"><div class="role-dot" style="background:#E8192C;"></div> Lead — Content & Reels | Link would be providecd by Yashika</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Write final reel scripts, direct the 1 reel shoot</li>
+          <li>Design all Instagram/FB post graphics (poster variants, story templates)</li>
+          <li>Own the weekly content calendar — ensure posts go out on time</li>
+          <li>Create caption copy for all posts including hooks</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>3 reels live by May 12. 5+ posts/week across platforms.</strong></div>
+      </div>
+
+      <!-- Chhavi -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#E8192C,#9f1239);">CS</div>
+          <div>
+            <div class="member-name">Alpesh Saxena</div>
+            <div class="member-role"><div class="role-dot" style="background:#E8192C;"></div> Content — Video Edit & Stories</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Mailing Schools & Organisation about the program</li>
+          <li>Creating refferral links</li>
+          <li>Taking Charge in my absence (Backup Resource)</li>
+          <li>Drop Inputs whenever & Wherever needed</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>Reels edited and posted within 24hrs of shoot. Stories posted daily.</strong></div>
+      </div>
+
+      <!-- Navya -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#ec4899,#9333ea);">NA</div>
+          <div>
+            <div class="member-name">Navya Agarwal - 6 PM</div>
+            <div class="member-role"><div class="role-dot" style="background:#ec4899;"></div> Content — Copywriting & Blog - Link would be provided by Navya</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Write the LinkedIn - 10 Groups/ blog article - 7: "Why every student needs a creativity bootcamp"</li>
+          <li>Draft WhatsApp Broadcast messages (warm, not spammy)</li>
+          <li>Write all cold outreach DM scripts for influencers and ANON Facebook groups - 10 Groups </li>
+          <li>Create the "Summer Camp" Whatsapp Group</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>Blog live by May 15. All outreach scripts drafted by May 10.</strong></div>
+      </div>
+
+      <!-- Srijan -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#f59e0b,#d97706);">SP</div>
+          <div>
+            <div class="member-name">Srijan Pradhan - 9:30 PM</div>
+            <div class="member-role"><div class="role-dot" style="background:#f59e0b;"></div> Strategy — Meta Ads Manager - Link would be provided by Srijan</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Support me with Graphics & Videos (Editing)</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>Reels by 11th May &lt; Max. 13th May.</strong></div>
+      </div>
+
+      <!-- Ridhima -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#f59e0b,#b45309);">RG</div>
+          <div>
+            <div class="member-name">Ila Arun</div>
+            <div class="member-role"><div class="role-dot" style="background:#f59e0b;"></div> Strategy — Campaign Coordinator</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>5 Prominent Principals (Names Will be added Once 5 are done)</li>
+          <li>Demo - Orientation - Summer Camp XYZ | Plans</li>
+          <li>Chat | Call | Emails</li>
+          <li>Coordinate demo class scheduling with interested schools</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong> by May 10.</strong></div>
+      </div>
+
+      <!-- Mahi -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#2255A4,#1e40af);">MC</div>
+          <div>
+            <div class="member-name">Mahi Chauhan - </div>
+            <div class="member-role"><div class="role-dot" style="background:#2255A4;"></div> Outreach — Parent Facebook Groups</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Join 10–15 ANON Facebook parenting/education groups (local + national)</li>
+          <li>Take up Quora(Personal) and Reddit (Personal)</li>
+          <li>Engage with comments in groups — answer questions, build trust</li>
+          <li>Identify and shortlist 5 micro-influencers (Instagram) for collab approach</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>Posts in 10 groups by May 12. 5 influencer DMs sent by May 10.</strong></div>
+      </div>
+
+      <!-- Srishti -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#2255A4,#3b82f6);">SJ</div>
+          <div>
+            <div class="member-name">Srishti Juneja - 4 PM</div>
+            <div class="member-role"><div class="role-dot" style="background:#2255A4;"></div> Outreach — Influencer & Collab - Link would be provided by Srishti</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Reel Creations - 3 Reels </li>
+          <li>Mail Schools, Organisation, Influencers</li>
+          <li>Captions For Graphics or Reels</li>
+          <li>Post in relevant Quora Space, Blogs and Reddit threads authentically</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>At least 2 influencer collabs confirmed by May 18.</strong></div>
+      </div>
+
+      <!-- Pooja -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#2255A4,#0284c7);">PK</div>
+          <div>
+            <div class="member-name">Pooja Kapse - 1 PM</div>
+            <div class="member-role"><div class="role-dot" style="background:#2255A4;"></div> Outreach — DM & Lead Follow-up - - Link would be provided by Pooja </div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Send personalised follow-up with those Referral people</li>
+          <li>Manage registration link sharing across DM outreach</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>Zero unanswered DMs &gt;2hrs. 50+ personalised follow-up DMs per week.</strong></div>
+      </div>
+
+      <!-- Rahul -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#10b981,#059669);">RG</div>
+          <div>
+            <div class="member-name">Rahul Gupta - 9 PM</div>
+            <div class="member-role"><div class="role-dot" style="background:#10b981;"></div> Community — School Outreach - </div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Identify schools - Database - Email |  School Name | Contact | Delhi</li>
+          <li>Send personalised outreach to school coordinators / PTAs (not principals first)</li>
+          <li>Coordinate and facilitate the free 20-min demo class for school cohorts</li>
+          <li>Pitch the paid camp to demo class attendees post-session</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>5 schools contacted by May 11. At least 2 demo classes conducted by May 18.</strong></div>
+      </div>
+
+      <!-- Swastika -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#10b981,#0d9488);">SJ</div>
+          <div>
+            <div class="member-name">Maanya: 5:30 PM + Yuvakshi - 8:30 PM</div>
+            <div class="member-role"><div class="role-dot" style="background:#10b981;"></div> Community — Apartment & Referral - - Link would be provided by Maanya</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Maanya - Reel 1 - Raw</li>
+          <li>Manage the Referral Program: distribute referral codes to registered students</li>
+          <li>Post in LinkedIn parenting/education communities with blog content</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>5+ apartment group posts done. Referral program live by May 15.</strong></div>
+      </div>
+
+      <!-- Ashmit -->
+      <div class="member-card">
+        <div class="member-top">
+          <div class="member-avatar" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);">AT</div>
+          <div>
+            <div class="member-name">Ashmit Tamoli - 9 PM</div>
+            <div class="member-role"><div class="role-dot" style="background:#8b5cf6;"></div> Tech — Tracking & Ops</div>
+          </div>
+        </div>
+        <ul class="member-tasks">
+          <li>Database Creation | Name | Phone | Email</li>
+          <li>Create the referral code system (name-based unique codes in Google Form)</li>
+          <li>Generate a proper QR code for the registration link — share with all team members</li>
+          <li>Send automated confirmation messages to registrants via WhatsApp / email</li>
+          <li>Maintain lead list: interested but not yet registered — flag to Pooja for follow-up</li>
+        </ul>
+        <div class="member-kpi">🎯 KPI: <strong>All systems live by May 10. QR code delivered to team by May 9.</strong></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ 06 · DO & DON'T ═══════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">06 · Ground Rules</div>
+    <h2 class="section-title">The Do's and Don'ts</h2>
+    <p class="section-desc">To protect brand reputation and avoid annoying the audience you haven't exhausted yet.</p>
+
+    <div class="dodont-grid">
+      <div class="dodont-col">
+        <div class="dodont-header do-header">✅ DO — Green Light</div>
+        <ul class="dodont-items">
+          <li><span class="check">✓</span> Post in communities where you're genuinely a member and have credibility — authentic voice wins.</li>
+          <li><span class="check">✓</span> Personalise every outreach DM. "Hey [Name], saw you're interested in education for kids…" converts 10x better than copy-paste.</li>
+          <li><span class="check">✓</span> Use the poster as a WhatsApp status by all team members — passive reach, no pressure.</li>
+          <li><span class="check">✓</span> Show behind-the-scenes of camp preparation — it makes it feel real and trustworthy.</li>
+          <li><span class="check">✓</span> Respond to every comment on every post within 2 hours. Engagement = more reach.</li>
+          <li><span class="check">✓</span> Update seat count every 2–3 days even if approximate — urgency drives action.</li>
+          <li><span class="check">✓</span> Treat the demo class as a sales moment — it's the highest conversion touchpoint you have.</li>
+          <li><span class="check">✓</span> Ask registered students to share the poster on their own WhatsApp status — 1 parent might bring 3 more.</li>
+        </ul>
+      </div>
+      <div class="dodont-col">
+        <div class="dodont-header dont-header">❌ DON'T — Red Flags</div>
+        <ul class="dodont-items">
+          <li><span class="cross">✗</span> Don't blast the same message to exhausted communities again — you'll get muted and damage future reach.</li>
+          <li><span class="cross">✗</span> Don't use generic captions — "Join our amazing summer camp!" is invisible. Specific, story-driven hooks only.</li>
+          <li><span class="cross">✗</span> Don't approach principals directly without a warm intro — respect the "rare" rule. Use coordinators first.</li>
+          <li><span class="cross">✗</span> Don't run ads without a daily review. Wasted spend on bad targeting is the most common mistake.</li>
+          <li><span class="cross">✗</span> Don't post 3 things in one day then go silent for 4 days. Consistency &gt; burst.</li>
+          <li><span class="cross">✗</span> Don't create content without a hook in the first 2 seconds — nobody stops scrolling for a logo reveal.</li>
+          <li><span class="cross">✗</span> Don't let any team member work without knowing their KPI — vague roles = dropped balls.</li>
+          <li><span class="cross">✗</span> Don't wait till the last week to push registrations — urgency works best when built gradually over 4 weeks.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ 07 · SUCCESS METRICS ═══════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">07 · Success Metrics</div>
+    <h2 class="section-title">How You'll Know It's Working</h2>
+    <p class="section-desc">Track these weekly. If any metric is off-track, you'll know which pillar to fix.</p>
+
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-value" style="color:var(--red);">30+</div>
+        <div class="metric-label">Target Registrations<br>(minimum viable camp)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value" style="color:var(--gold);">20</div>
+        <div class="metric-label">Registrations by<br>Early Bird (May 20)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value" style="color:var(--blue-light);">3</div>
+        <div class="metric-label">Reels posted &<br>boosted via Meta Ads</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value" style="color:var(--green);">10K+</div>
+        <div class="metric-label">Organic reel views<br>(combined, 30 days)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value" style="color:var(--purple);">2</div>
+        <div class="metric-label">Influencer collab<br>posts confirmed</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value" style="color:var(--pink);">2</div>
+        <div class="metric-label">School demo classes<br>conducted</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value" style="color:var(--red);">&lt;₹150</div>
+        <div class="metric-label">Cost per registration<br>via Meta Ads</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value" style="color:var(--gold);">5+</div>
+        <div class="metric-label">Video testimonials<br>collected post-camp</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer class="site-footer">
+  <p><strong>AGF GeNxt RISE</strong> · Marketing Plan of Action · Prepared May 2026</p>
+  <p style="margin-top:6px;">Reinvent · Inspire · Skill · Empower — <strong>anon.org.in</strong></p>
+</footer>
+
+</body>
+</html>
